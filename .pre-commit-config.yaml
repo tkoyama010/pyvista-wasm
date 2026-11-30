@@ -48,7 +48,7 @@ repos:
         # the MADR "* Status:" bullet style that mdformat normalises to "- ".
         exclude: ^(slides/slides\.md|docs/decisions/.*\.md)$
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: "v2.31.2"
+    rev: "v2.31.3"
     hooks:
       - id: pyproject-fmt
         args: ["--keep-full-version"]
@@ -58,7 +58,7 @@ repos:
       - id: validate-pyproject
         additional_dependencies: ["validate-pyproject-schema-store[all]"]
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.9
+    rev: 0.13.10
     hooks:
       - id: uv-lock
   - repo: https://github.com/astral-sh/ruff-pre-commit
@@ -70,7 +70,7 @@ repos:
       # Run the formatter
       - id: ruff-format
   - repo: https://github.com/djlint/djLint
-    rev: v1.54.0
+    rev: v1.54.2
     hooks:
       - id: djlint-reformat-jinja
         files: src/pyvista_wasm/templates/.*\.html$
@@ -103,7 +103,7 @@ repos:
         # SPEC 0: Use minimum supported numpy version
         additional_dependencies: [numpy>=2.0]
   - repo: https://github.com/adamchainz/blacken-docs
-    rev: 1.20.0
+    rev: 1.21.0
     hooks:
       - id: blacken-docs
         additional_dependencies: [black==24.10.0]
