@@ -745,7 +745,7 @@ class: text-left
 
 <div class="pt-6 flex justify-center">
   <img
-    src="https://camo.githubusercontent.com/7dea1c99a8ae08f72b5b814eddf6038e54ecae986e51a6bcddd6aed87ae62f6c/68747470733a2f2f636f6e747269622e726f636b732f696d6167653f7265706f3d707976697374612f70797669737461"
+    src="https://contrib.rocks/image?repo=pyvista/pyvista"
     alt="PyVista contributors"
     class="max-h-[380px] w-auto"
   />
