@@ -1173,6 +1173,24 @@ function toPx(value: number, scale: PixelScale): number {
 }
 
 /**
+ * Pair each x value of a series with its y value, skipping missing y values.
+ * @param series - Series whose x and y arrays may have different lengths.
+ * @returns Pairs of x and y values that both exist.
+ */
+function seriesPoints(series: {
+  x: number[];
+  y: number[];
+}): [number, number][] {
+  return series.x.reduce<[number, number][]>((points, xv, i) => {
+    const yv = series.y[i];
+    if (yv !== undefined) {
+      points.push([xv, yv]);
+    }
+    return points;
+  }, []);
+}
+
+/**
  * Render 2D chart overlays onto a canvas layered above the WebGL canvas.
  *
  * Charts are drawn with the 2D canvas API instead of VTK chart classes
@@ -1295,24 +1313,18 @@ function setupCharts(
     if (series.kind === "bar") {
       const barWidth = (plotWidth / series.x.length) * BarWidthFactor;
       ctx.fillStyle = color;
-      for (const [i, xv] of series.x.entries()) {
-        const yv = series.y[i];
-        if (yv !== undefined) {
-          const left = toPx(xv, xScale) - barWidth / 2;
-          const top = toPx(yv, yScale);
-          ctx.fillRect(left, top, barWidth, yOrigin - top);
-        }
+      for (const [xv, yv] of seriesPoints(series)) {
+        const left = toPx(xv, xScale) - barWidth / 2;
+        const top = toPx(yv, yScale);
+        ctx.fillRect(left, top, barWidth, yOrigin - top);
       }
     } else if (series.kind === "scatter") {
       ctx.fillStyle = color;
       const radius = (series.size ?? DefaultMarkerSize) / 2;
-      for (const [i, xv] of series.x.entries()) {
-        const yv = series.y[i];
-        if (yv !== undefined) {
-          ctx.beginPath();
-          ctx.arc(toPx(xv, xScale), toPx(yv, yScale), radius, 0, Math.PI * 2);
-          ctx.fill();
-        }
+      for (const [xv, yv] of seriesPoints(series)) {
+        ctx.beginPath();
+        ctx.arc(toPx(xv, xScale), toPx(yv, yScale), radius, 0, Math.PI * 2);
+        ctx.fill();
       }
     } else {
       ctx.strokeStyle = color;
@@ -1734,25 +1746,26 @@ function collectEdgeIntersections(
   inPoints: Float32Array | Uint32Array,
 ): number[] {
   const edgePoints: number[] = [];
-  for (const edge of tri) {
-    const [ai, bi, sa, sb] = edge;
-    if ((sa <= value && value < sb) || (sb <= value && value < sa)) {
-      const t = (value - sa) / (sb - sa);
-      edgePoints.push(
-        at(inPoints, ai * PointStride + Xoffset) +
-          t *
-            (at(inPoints, bi * PointStride + Xoffset) -
-              at(inPoints, ai * PointStride + Xoffset)),
-        at(inPoints, ai * PointStride + Yoffset) +
-          t *
-            (at(inPoints, bi * PointStride + Yoffset) -
-              at(inPoints, ai * PointStride + Yoffset)),
-        at(inPoints, ai * PointStride + Zoffset) +
-          t *
-            (at(inPoints, bi * PointStride + Zoffset) -
-              at(inPoints, ai * PointStride + Zoffset)),
-      );
-    }
+  const crossing = tri.filter(
+    ([, , sa, sb]) =>
+      (sa <= value && value < sb) || (sb <= value && value < sa),
+  );
+  for (const [ai, bi, sa, sb] of crossing) {
+    const t = (value - sa) / (sb - sa);
+    edgePoints.push(
+      at(inPoints, ai * PointStride + Xoffset) +
+        t *
+          (at(inPoints, bi * PointStride + Xoffset) -
+            at(inPoints, ai * PointStride + Xoffset)),
+      at(inPoints, ai * PointStride + Yoffset) +
+        t *
+          (at(inPoints, bi * PointStride + Yoffset) -
+            at(inPoints, ai * PointStride + Yoffset)),
+      at(inPoints, ai * PointStride + Zoffset) +
+        t *
+          (at(inPoints, bi * PointStride + Zoffset) -
+            at(inPoints, ai * PointStride + Zoffset)),
+    );
   }
 
   return edgePoints;
@@ -1811,27 +1824,26 @@ async function applyContourManual(
         [index1, index2, s1, s2],
         [index2, index0, s2, s0],
       ];
-      for (const value of values) {
-        const edgePoints = collectEdgeIntersections(tri, value, inPoints);
-
-        if (edgePoints.length === EdgePointsRequired) {
-          const Index0 = 0;
-          const Index1 = 1;
-          const Index2 = 2;
-          const Index3 = 3;
-          const Index4 = 4;
-          const Index5 = 5;
-          outPoints.push(
-            edgePoints[Index0] ?? 0,
-            edgePoints[Index1] ?? 0,
-            edgePoints[Index2] ?? 0,
-            edgePoints[Index3] ?? 0,
-            edgePoints[Index4] ?? 0,
-            edgePoints[Index5] ?? 0,
-          );
-          outPolys.push(OutPolyVerts, pointIndex, pointIndex + 1);
-          pointIndex += PointIndexIncrement;
-        }
+      const contours = values
+        .map((value) => collectEdgeIntersections(tri, value, inPoints))
+        .filter((edgePoints) => edgePoints.length === EdgePointsRequired);
+      for (const edgePoints of contours) {
+        const Index0 = 0;
+        const Index1 = 1;
+        const Index2 = 2;
+        const Index3 = 3;
+        const Index4 = 4;
+        const Index5 = 5;
+        outPoints.push(
+          edgePoints[Index0] ?? 0,
+          edgePoints[Index1] ?? 0,
+          edgePoints[Index2] ?? 0,
+          edgePoints[Index3] ?? 0,
+          edgePoints[Index4] ?? 0,
+          edgePoints[Index5] ?? 0,
+        );
+        outPolys.push(OutPolyVerts, pointIndex, pointIndex + 1);
+        pointIndex += PointIndexIncrement;
       }
     }
 
