@@ -2,16 +2,14 @@
 
 ## [0.18.0](https://github.com/tkoyama010/pyvista-wasm/compare/pyvista-wasm-v0.17.0...pyvista-wasm-v0.18.0) (2026-12-11)
 
-
 ### Features
 
-* add manually triggered pi agent workflow ([#880](https://github.com/tkoyama010/pyvista-wasm/issues/880)) ([047cd4d](https://github.com/tkoyama010/pyvista-wasm/commit/047cd4d316ac5d7ed9e8a3b45ce7564427709453))
-
+- add manually triggered pi agent workflow ([#880](https://github.com/tkoyama010/pyvista-wasm/issues/880)) ([047cd4d](https://github.com/tkoyama010/pyvista-wasm/commit/047cd4d316ac5d7ed9e8a3b45ce7564427709453))
 
 ### Bug Fixes
 
-* adapt lint setup for Biome 2.6.9 ([#914](https://github.com/tkoyama010/pyvista-wasm/issues/914)) ([f70dbf9](https://github.com/tkoyama010/pyvista-wasm/commit/f70dbf92ab096b5b03e6b0e8b77b6e3cbafb01b1))
-* load contributors image from contrib.rocks directly ([#913](https://github.com/tkoyama010/pyvista-wasm/issues/913)) ([174abb1](https://github.com/tkoyama010/pyvista-wasm/commit/174abb1d7dcc246b078db5d2d6427f8ee2114058))
+- adapt lint setup for Biome 2.6.9 ([#914](https://github.com/tkoyama010/pyvista-wasm/issues/914)) ([f70dbf9](https://github.com/tkoyama010/pyvista-wasm/commit/f70dbf92ab096b5b03e6b0e8b77b6e3cbafb01b1))
+- load contributors image from contrib.rocks directly ([#913](https://github.com/tkoyama010/pyvista-wasm/issues/913)) ([174abb1](https://github.com/tkoyama010/pyvista-wasm/commit/174abb1d7dcc246b078db5d2d6427f8ee2114058))
 
 ## [0.17.0](https://github.com/tkoyama010/pyvista-wasm/compare/pyvista-wasm-v0.16.0...pyvista-wasm-v0.17.0) (2026-11-13)
 
