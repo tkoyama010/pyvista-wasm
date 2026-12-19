@@ -57,8 +57,8 @@ optional-dependencies.dev = [
   "tox>=4.0.0,<4.68.0",
 ]
 optional-dependencies.docs = [
-  "jupyterlite-core>=0.8.4; python_version>='3.13' and python_version<'3.14'",
-  "jupyterlite-pyodide-kernel>=0.8.6; python_version>='3.13' and python_version<'3.14'",
+  "jupyterlite-core>=0.8.4,<0.9; python_version>='3.13' and python_version<'3.14'",
+  "jupyterlite-pyodide-kernel>=0.8.6,<0.9; python_version>='3.13' and python_version<'3.14'",
   "jupyterlite-sphinx>=0.9.3; python_version>='3.13' and python_version<'3.14'",
   "jupytext>=1.16.0,<1.20.0; python_version>='3.13'",
   "myst-parser>=4.0.0,<6.0.0; python_version>='3.13'",
