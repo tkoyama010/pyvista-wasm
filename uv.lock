@@ -2111,8 +2111,8 @@ test = [
 requires-dist = [
     { name = "gitpython", specifier = ">=3.2.1" },
     { name = "jinja2", specifier = ">=3.1.0,<3.2.0" },
-    { name = "jupyterlite-core", marker = "python_full_version == '3.13.*' and extra == 'docs'", specifier = ">=0.8.4" },
-    { name = "jupyterlite-pyodide-kernel", marker = "python_full_version == '3.13.*' and extra == 'docs'", specifier = ">=0.8.6" },
+    { name = "jupyterlite-core", marker = "python_full_version == '3.13.*' and extra == 'docs'", specifier = ">=0.8.4,<0.9" },
+    { name = "jupyterlite-pyodide-kernel", marker = "python_full_version == '3.13.*' and extra == 'docs'", specifier = ">=0.8.6,<0.9" },
     { name = "jupyterlite-sphinx", marker = "python_full_version == '3.13.*' and extra == 'docs'", specifier = ">=0.9.3" },
     { name = "jupytext", marker = "python_full_version >= '3.13' and extra == 'docs'", specifier = ">=1.16.0,<1.20.0" },
     { name = "lazy-loader", specifier = ">=0.4.0,<0.7.0" },
