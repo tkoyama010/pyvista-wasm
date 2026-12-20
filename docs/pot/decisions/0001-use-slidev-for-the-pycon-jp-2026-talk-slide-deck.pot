@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"POT-Creation-Date: 2026-12-20 03:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -442,39 +442,51 @@ msgstr ""
 msgid "JupyterLab/RISE"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:142
 msgid "Live web demo embedding"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:142
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:143
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:144
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:145
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:146
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:147
 msgid "✓"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:142
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:143
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:144
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:145
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:146
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:147
 msgid "~"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:142
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:143
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:146
 msgid "✗"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:143
 msgid "Code syntax highlighting"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:144
 msgid "Ease of authoring"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:145
 msgid "Portability"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:146
 msgid "Version-control friendliness"
 msgstr ""
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:147
 msgid "Community adoption"
 msgstr ""
 

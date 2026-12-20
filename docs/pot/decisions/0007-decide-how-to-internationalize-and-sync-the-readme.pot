@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"POT-Creation-Date: 2026-12-20 03:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -429,47 +429,62 @@ msgstr ""
 msgid "Single-source build-time"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:135
 msgid "English authoritative source"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:135
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:136
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:137
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:138
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:139
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:140
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:141
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:142
 msgid "✓"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:135
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:137
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:140
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:141
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:142
 msgid "~"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:136
 msgid "GitHub native README.<lang>.md rendering"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:137
 msgid "Standard Readme layout preserved"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:138
 msgid "Structural drift detected"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:138
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:139
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:140
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:141
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:142
 msgid "✗"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:139
 msgid "Content drift detected"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:140
 msgid "Zero-cost / GitHub-native"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:141
 msgid "Low maintenance burden"
 msgstr ""
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:142
 msgid "Consistency with ADR-0008/0006"
 msgstr ""
 

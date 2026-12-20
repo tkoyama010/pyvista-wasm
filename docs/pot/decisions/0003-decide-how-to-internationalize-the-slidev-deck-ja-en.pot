@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"POT-Creation-Date: 2026-12-20 03:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -400,39 +400,49 @@ msgstr ""
 msgid "Build-time locale"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:125
 msgid "Single-language rendering (runtime switch)"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:125
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:126
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:127
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:128
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:129
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:130
 msgid "✓"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:125
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:126
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:127
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:129
 msgid "~"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:125
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:126
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:130
 msgid "✗"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:126
 msgid "Independent JA/EN maintenance"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:127
 msgid "Compatibility with ADR-0002 deployment"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:128
 msgid "Zero-cost / GitHub-native"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:129
 msgid "Authoring ergonomics"
 msgstr ""
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:130
 msgid "Low build-time impact"
 msgstr ""
 
