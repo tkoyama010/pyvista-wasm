@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"POT-Creation-Date: 2026-12-20 03:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -384,39 +384,50 @@ msgstr ""
 msgid "PR-template checklist"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:124
 msgid "Structural drift detection"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:124
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:126
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:127
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:128
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:129
 msgid "✓"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:124
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:125
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:126
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:127
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:128
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:129
 msgid "✗"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:125
 msgid "Content drift detection"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:125
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:126
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:128
 msgid "~"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:126
 msgid "CI enforcement (automated)"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:127
 msgid "Zero-cost / GitHub-native"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:128
 msgid "Minimal maintenance burden"
 msgstr ""
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:129
 msgid "Catches swapped key assignments"
 msgstr ""
 

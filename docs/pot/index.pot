@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"POT-Creation-Date: 2026-12-20 03:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -64,19 +64,19 @@ msgstr ""
 msgid "[PyVista](https://github.com/pyvista/pyvista)-like API for [VTK.wasm](https://kitware.github.io/vtk-wasm/) — bring intuitive 3D visualization to the browser using WebAssembly."
 msgstr ""
 
-#: ../index.md:18
+#: ../../README.md:18
 msgid "[Try it with JupyterLite]"
 msgstr ""
 
-#: ../index.md:18
+#: ../../README.md:18
 msgid "[Try it with Stlite]"
 msgstr ""
 
-#: ../index.md:18
+#: ../../README.md:18
 msgid "[Try it with marimo]"
 msgstr ""
 
-#: ../index.md:18
+#: ../../README.md:20
 msgid "![jupyterlite-preview]"
 msgstr ""
 
@@ -84,7 +84,7 @@ msgstr ""
 msgid "jupyterlite-preview"
 msgstr ""
 
-#: ../index.md:20
+#: ../../README.md:20
 msgid "![stlite-preview]"
 msgstr ""
 
@@ -92,7 +92,7 @@ msgstr ""
 msgid "stlite-preview"
 msgstr ""
 
-#: ../index.md:20
+#: ../../README.md:20
 msgid "![marimo-preview]"
 msgstr ""
 

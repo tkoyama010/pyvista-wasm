@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"POT-Creation-Date: 2026-12-20 03:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -392,43 +392,60 @@ msgstr ""
 msgid "Takahashi method"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:126
 msgid "Audience focus and comprehension"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:126
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:127
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:128
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:129
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:130
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:131
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:132
 msgid "✓"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:126
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:127
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:128
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:129
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:130
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:132
 msgid "~"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:126
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:127
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:128
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:129
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:130
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:131
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:132
 msgid "✗"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:127
 msgid "Narrative clarity"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:128
 msgid "Live-presentation pacing"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:129
 msgid "Slide-source readability under VCS"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:130
 msgid "Alignment with best practices"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:131
 msgid "Compatibility with code/diagram/demo slides"
 msgstr ""
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:132
 msgid "Verifiable compliance criterion"
 msgstr ""
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"POT-Creation-Date: 2026-12-20 03:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -428,42 +428,50 @@ msgstr ""
 msgid "Build artifact only"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:141
 msgid "Zero-cost hosting"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:141
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:142
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:143
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:144
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:145
 #: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:146
 msgid "✓"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:142
 msgid "Auto-deploy on push to main"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:142
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:143
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:144
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:145
 #: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:146
 msgid "✗"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:143
 msgid "Per-PR live preview URL"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:144
 msgid "Ease of setup"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:144
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:145
 #: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:146
 msgid "~"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:145
 msgid "Low maintenance burden"
 msgstr ""
 
-#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:139
+#: ../decisions/0002-decide-how-to-preview-slides-in-pull-requests-and-deploy-the-deck-from-main.md:146
 msgid "Compatibility with existing `gh-pages` redirect"
 msgstr ""
 
