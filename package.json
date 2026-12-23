@@ -9,10 +9,10 @@
     "watch": "esbuild ts/renderer.ts --bundle --format=iife --outfile=src/pyvista_wasm/templates/renderer.js --target=es2017 --watch"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.11",
     "esbuild": "^0.28",
-    "eslint-plugin-jsdoc": "^65.5.7",
-    "typebox": "^1.4.7",
+    "eslint-plugin-jsdoc": "^65.8.5",
+    "typebox": "^1.4.9",
     "typescript": "^7.0"
   },
   "overrides": {
