@@ -2,19 +2,19 @@
 # Copyright (C) 2026, Tetsuo Koyama
 # This file is distributed under the same license as the pyvista-wasm package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 # Translators:
 # Tetsuo Koyama <tkoyama010@gmail.com>, 2026
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 14:47+0900\n"
-"PO-Revision-Date: 2026-10-31 08:59+0000\n"
+"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"PO-Revision-Date: 2026-12-27 07:32+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2026\n"
-"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/310886/ja/)\n"
+"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/312789/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -808,71 +808,71 @@ msgid ""
 "criteria. ✓ = strong, ~ = partial, ✗ = weak."
 msgstr "以下の表は各選択肢が評価基準に対してどのようにスコアするかを要約する。✓ = 強い、~ = 部分的、✗ = 弱い。"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Criterion"
 msgstr "評価基準"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Structural parity only"
 msgstr "構造パリティのみ"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Structural parity + stale check"
 msgstr "構造パリティ + 古いチェック"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Automated translation action"
 msgstr "自動翻訳Action"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Dual-maintenance (status quo)"
 msgstr "デュアル保守（現状）"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Single-source build-time"
 msgstr "単一情報源ビルド時"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "English authoritative source"
 msgstr "英語権威ある情報源"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "✓"
 msgstr "✓"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "~"
 msgstr "~"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "GitHub native README.<lang>.md rendering"
 msgstr "GitHubネイティブなREADME.<lang>.mdレンダリング"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Standard Readme layout preserved"
 msgstr "Standard Readmeレイアウト維持"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Structural drift detected"
 msgstr "構造的ドリフト検出"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "✗"
 msgstr "✗"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Content drift detected"
 msgstr "コンテンツドリフト検出"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Zero-cost / GitHub-native"
 msgstr "ゼロコスト / GitHubネイティブ"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Low maintenance burden"
 msgstr "低保守負担"
 
-#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:0
+#: ../decisions/0007-decide-how-to-internationalize-and-sync-the-readme.md:133
 msgid "Consistency with ADR-0008/0006"
 msgstr "ADR-0008/0006との整合性"
 
