@@ -2,19 +2,19 @@
 # Copyright (C) 2026, Tetsuo Koyama
 # This file is distributed under the same license as the pyvista-wasm package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 # Translators:
 # Tetsuo Koyama <tkoyama010@gmail.com>, 2026
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 14:47+0900\n"
-"PO-Revision-Date: 2026-10-31 08:59+0000\n"
+"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"PO-Revision-Date: 2026-12-27 07:33+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2026\n"
-"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/310886/ja/)\n"
+"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/312789/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -656,67 +656,67 @@ msgid ""
 "criteria. ✓ = strong, ~ = partial, ✗ = weak."
 msgstr "以下の表は各選択肢が評価基準に対してどのようにスコアするかを要約する。✓ = 強い、~ = 部分的、✗ = 弱い。"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Criterion"
 msgstr "評価基準"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "1 slide, 1 message"
 msgstr "1スライド、1メッセージ"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "1 slide, 1 topic"
 msgstr "1スライド、1トピック"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Free-form"
 msgstr "フリーフォーム"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Lessig method"
 msgstr "Lessigメソッド"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Takahashi method"
 msgstr "Takahashiメソッド"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Audience focus and comprehension"
 msgstr "聴衆の集中と理解"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "✓"
 msgstr "✓"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "~"
 msgstr "~"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "✗"
 msgstr "✗"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Narrative clarity"
 msgstr "ナラティブの明確さ"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Live-presentation pacing"
 msgstr "ライブプレゼンテーションのペーシング"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Slide-source readability under VCS"
 msgstr "VCS下でのスライドソースの可読性"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Alignment with best practices"
 msgstr "ベストプラクティスとの整合性"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Compatibility with code/diagram/demo slides"
 msgstr "コード/図/デモスライドとの互換性"
 
-#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:0
+#: ../decisions/0004-adopt-the-1-slide-1-message-principle-for-the-slide-deck.md:124
 msgid "Verifiable compliance criterion"
 msgstr "検証可能な準拠基準"
 
