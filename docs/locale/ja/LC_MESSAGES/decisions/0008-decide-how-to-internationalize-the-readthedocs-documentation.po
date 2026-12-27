@@ -2,19 +2,19 @@
 # Copyright (C) 2026, Tetsuo Koyama
 # This file is distributed under the same license as the pyvista-wasm package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 # Translators:
 # Tetsuo Koyama <tkoyama010@gmail.com>, 2026
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 14:47+0900\n"
-"PO-Revision-Date: 2026-10-31 08:58+0000\n"
+"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"PO-Revision-Date: 2026-12-27 07:32+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2026\n"
-"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/310886/ja/)\n"
+"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/312789/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -731,63 +731,66 @@ msgid ""
 "criteria. ✓ = strong, ~ = partial, ✗ = weak."
 msgstr "以下の表は各選択肢が評価基準に対してどのようにスコアするかを要約する。✓ = 強い、~ = 部分的、✗ = 弱い。"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Criterion"
 msgstr "評価基準"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Sphinx gettext + RTD translations"
 msgstr "Sphinx gettext + RTD翻訳"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Per-language source trees"
 msgstr "言語ごとのソースツリー"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "External service (Crowdin/Transifex/Weblate)"
 msgstr "外部サービス（Crowdin/Transifex/Weblate）"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Keep English-only"
 msgstr "英語のみ維持"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Single-language rendering per locale (RTD URL + switcher)"
 msgstr "ロケールごとの単一言語レンダリング（RTD URL + スイッチャー）"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:124
 msgid "✓"
 msgstr "✓"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:124
 msgid "✗"
 msgstr "✗"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Independent maintenance of each translation"
 msgstr "各翻訳の独立保守"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Compatibility with existing RTD build (Sphinx + JupyterLite)"
 msgstr "既存RTDビルドとの互換性（Sphinx + JupyterLite）"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:124
 msgid "~"
 msgstr "~"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Zero-cost / GitHub-native"
 msgstr "ゼロコスト / GitHubネイティブ"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Contributor ergonomics (PR-based, no proprietary tooling)"
 msgstr "コントリビューターエルゴノミクス（PRベース、独自ツールなし）"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Low build-time / config complexity"
 msgstr "低ビルド時間 / 設定複雑さ"
 
-#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:0
+#: ../decisions/0008-decide-how-to-internationalize-the-readthedocs-documentation.md:116
 msgid "Reuses existing `docs/conf.py` i18n config"
 msgstr "既存の `docs/conf.py` i18n設定を再利用"
 
