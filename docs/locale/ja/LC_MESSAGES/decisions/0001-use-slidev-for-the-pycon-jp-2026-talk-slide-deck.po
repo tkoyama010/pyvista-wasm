@@ -2,19 +2,19 @@
 # Copyright (C) 2026, Tetsuo Koyama
 # This file is distributed under the same license as the pyvista-wasm package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 # Translators:
 # Tetsuo Koyama <tkoyama010@gmail.com>, 2026
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 14:47+0900\n"
-"PO-Revision-Date: 2026-10-31 08:59+0000\n"
+"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"PO-Revision-Date: 2026-12-27 07:32+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2026\n"
-"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/310886/ja/)\n"
+"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/312789/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -641,71 +641,71 @@ msgid ""
 "criteria. ✓ = strong, ~ = partial, ✗ = weak."
 msgstr "以下の表は各選択肢が評価基準に対してどのようにスコアするかを要約する。✓ = 強い、~ = 部分的、✗ = 弱い。"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Criterion"
 msgstr "評価基準"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Slidev"
 msgstr "Slidev"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "sphinx-revealjs"
 msgstr "sphinx-revealjs"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "reveal.js"
 msgstr "reveal.js"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Marp"
 msgstr "Marp"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Google Slides"
 msgstr "Google Slides"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "PowerPoint"
 msgstr "PowerPoint"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "JupyterLab/RISE"
 msgstr "JupyterLab/RISE"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Live web demo embedding"
 msgstr "ライブウェブデモの埋め込み"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "✓"
 msgstr "✓"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "~"
 msgstr "~"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "✗"
 msgstr "✗"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Code syntax highlighting"
 msgstr "コードシンタックスハイライト"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Ease of authoring"
 msgstr "作成のしやすさ"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Portability"
 msgstr "ポータビリティ"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Version-control friendliness"
 msgstr "バージョン管理との親和性"
 
-#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:0
+#: ../decisions/0001-use-slidev-for-the-pycon-jp-2026-talk-slide-deck.md:140
 msgid "Community adoption"
 msgstr "コミュニティの採用"
 
