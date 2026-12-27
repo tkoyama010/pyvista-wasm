@@ -3,7 +3,7 @@ terraform {
   required_providers {
     github = {
       source  = "integrations/github"
-      version = "~> 6.6.0"
+      version = "~> 6.13.0"
     }
   }
 }
@@ -104,6 +104,84 @@ resource "github_branch_default" "this" {
   branch     = "main"
 }
 
+# Main ruleset: deletion and non-fast-forward protection, PR review rules, and
+# the required status checks that gate main. Bootstrapped in the GitHub UI and
+# imported into this state by the apply job on its first run (ruleset id
+# 14878462); see .github/workflows/terraform.yml.
+resource "github_repository_ruleset" "main" {
+  repository  = github_repository.this.name
+  name        = "main"
+  target      = "branch"
+  enforcement = "active"
+
+  conditions {
+    ref_name {
+      include = ["~DEFAULT_BRANCH"]
+      exclude = []
+    }
+  }
+
+  rules {
+    deletion         = true
+    non_fast_forward = true
+
+    pull_request {
+      required_approving_review_count   = 0
+      require_code_owner_review         = false
+      dismiss_stale_reviews_on_push     = false
+      require_last_push_approval        = false
+      required_review_thread_resolution = true
+      # The repository allows squash merges only; keep the ruleset in step.
+      allowed_merge_methods = ["squash"]
+    }
+
+    required_status_checks {
+      strict_required_status_checks_policy = true
+      do_not_enforce_on_create             = false
+
+      required_check {
+        context        = "pre-commit.ci - pr"
+        integration_id = 68672
+      }
+      required_check {
+        context        = "test (macos-latest, 3.14)"
+        integration_id = 15368
+      }
+      required_check {
+        context        = "test (ubuntu-latest, 3.13)"
+        integration_id = 15368
+      }
+      required_check {
+        context        = "test (ubuntu-latest, 3.14)"
+        integration_id = 15368
+      }
+      required_check {
+        context        = "test (windows-latest, 3.13)"
+        integration_id = 15368
+      }
+      required_check {
+        context = "docs/readthedocs.org:pyvista-wasm"
+      }
+    }
+  }
+
+  # Actor 5 is the admin RepositoryRole; actor 4640805 is the terraform-apply
+  # GitHub App (vars.GH_APP_ID), which needs the bypass so its tfstate commit
+  # can land on main. Declaring both here keeps the App bypass from being
+  # dropped on the next apply; the grant step in the workflow then finds
+  # nothing to add and exits.
+  bypass_actors {
+    actor_id    = 5
+    actor_type  = "RepositoryRole"
+    bypass_mode = "always"
+  }
+  bypass_actors {
+    actor_id    = 4640805
+    actor_type  = "Integration"
+    bypass_mode = "always"
+  }
+}
+
 # ponytail: Actions permissions (allowed actions, workflow permissions) are
 # not managed in Terraform. The GET /actions/permissions endpoint requires
 # Administration scope, which the auto GITHUB_TOKEN used by the read-only plan
@@ -158,12 +236,12 @@ resource "github_repository_environment" "terraform_apply" {
 
 # ponytail: the "main" branch deployment policy is bootstrapped in the GitHub
 # UI and left unmanaged here. The github_repository_environment_deployment_policy
-# resource is broken in provider v6.6.0 — import needs a numeric policy ID (not
-# the branch pattern) and the post-create read returns "Root object was present,
-# but now absent" when the policy already exists upstream. Re-add this resource
-# after upgrading the provider to >= v6.11 (PR #3162 fixes import + adds
-# policy_id attribute) and switch the workflow import to look up the numeric ID
-# via gh api .../deployment-branch-policies.
+# resource needed a numeric policy ID (not the branch pattern) on import and its
+# post-create read returned "Root object was present, but now absent" when the
+# policy already existed upstream; provider v6.11 (PR #3162) fixes both. The
+# provider pin is now past that, so re-add this resource and switch the workflow
+# import to look up the numeric ID via gh api
+# .../deployment-branch-policies when someone wants to version the policy too.
 # resource "github_repository_environment_deployment_policy" "main_only" {
 #   repository     = github_repository.this.name
 #   environment    = github_repository_environment.terraform_apply.environment
