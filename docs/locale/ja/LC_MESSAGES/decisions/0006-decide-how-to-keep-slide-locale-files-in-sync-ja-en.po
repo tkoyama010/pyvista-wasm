@@ -11,10 +11,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 14:47+0900\n"
-"PO-Revision-Date: 2026-10-31 08:59+0000\n"
+"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"PO-Revision-Date: 2026-12-27 07:32+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2026\n"
-"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/310886/ja/)\n"
+"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/312789/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -677,63 +677,63 @@ msgid ""
 "criteria. ✓ = strong, ~ = partial, ✗ = weak."
 msgstr "以下の表は各選択肢が評価基準に対してどのようにスコアするかを要約する。✓ = 強い、~ = 部分的、✗ = 弱い。"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Criterion"
 msgstr "評価基準"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Key-parity check"
 msgstr "キーパリティチェック"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Key-parity + value check"
 msgstr "キーパリティ + 値チェック"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "No enforcement (status quo)"
 msgstr "強制なし（現状）"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Single-source build-time"
 msgstr "単一情報源ビルド時"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "PR-template checklist"
 msgstr "PRテンプレートチェックリスト"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Structural drift detection"
 msgstr "構造的ドリフト検出"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "✓"
 msgstr "✓"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "✗"
 msgstr "✗"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Content drift detection"
 msgstr "コンテンツドリフト検出"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "~"
 msgstr "~"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "CI enforcement (automated)"
 msgstr "CI強制（自動）"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Zero-cost / GitHub-native"
 msgstr "ゼロコスト / GitHubネイティブ"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Minimal maintenance burden"
 msgstr "最小限の保守負担"
 
-#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:0
+#: ../decisions/0006-decide-how-to-keep-slide-locale-files-in-sync-ja-en.md:122
 msgid "Catches swapped key assignments"
 msgstr "入れ替わったキー割り当ての検出"
 
