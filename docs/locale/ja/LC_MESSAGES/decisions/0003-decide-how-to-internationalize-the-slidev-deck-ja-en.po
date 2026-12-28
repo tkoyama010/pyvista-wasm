@@ -11,10 +11,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pyvista-wasm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 14:47+0900\n"
-"PO-Revision-Date: 2026-10-31 08:59+0000\n"
+"POT-Creation-Date: 2026-11-15 00:17+0000\n"
+"PO-Revision-Date: 2026-12-27 07:32+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2026\n"
-"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/310886/ja/)\n"
+"Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/312789/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -734,63 +734,63 @@ msgid ""
 "criteria. ✓ = strong, ~ = partial, ✗ = weak."
 msgstr "以下の表は各選択肢が評価基準に対してどのようにスコアするかを要約する。✓ = 強い、~ = 部分的、✗ = 弱い。"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Criterion"
 msgstr "評価基準"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "slidev-addon-i18nb"
 msgstr "slidev-addon-i18nb"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Two separate decks"
 msgstr "2つの個別デッキ"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Inline JA/EN"
 msgstr "インライン JA/EN"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Custom vue-i18n"
 msgstr "カスタム vue-i18n"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Build-time locale"
 msgstr "ビルド時ロケール"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Single-language rendering (runtime switch)"
 msgstr "単一言語レンダリング（ランタイム切り替え）"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "✓"
 msgstr "✓"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "~"
 msgstr "~"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "✗"
 msgstr "✗"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Independent JA/EN maintenance"
 msgstr "JA/EN の独立したメンテナンス"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Compatibility with ADR-0002 deployment"
 msgstr "ADR-0002 デプロイとの互換性"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Zero-cost / GitHub-native"
 msgstr "ゼロコスト / GitHub ネイティブ"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Authoring ergonomics"
 msgstr "作成のエルゴノミクス"
 
-#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:0
+#: ../decisions/0003-decide-how-to-internationalize-the-slidev-deck-ja-en.md:123
 msgid "Low build-time impact"
 msgstr "ビルド時間への低影響"
 
