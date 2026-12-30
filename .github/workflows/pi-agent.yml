@@ -66,7 +66,7 @@ jobs:
           git config user.name 'tkoyama010'
           git config user.email 'tkoyama010@users.noreply.github.com'
       - name: Run Pi agent
-        uses: shaftoe/pi-coding-agent-action@63671c46f45edadc66938a67fa13c590773f803f  # v2.31.0
+        uses: shaftoe/pi-coding-agent-action@2b1495961882c5f9982dd4eeb379f89852261ad1  # v2.32.0
         with:
           github_token: ${{ secrets.TKOYAMA010_TOKEN }}
           provider: opencode
